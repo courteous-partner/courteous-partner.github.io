@@ -130,6 +130,36 @@
     color: var(--color-muted);
     margin-top: 8px;
   }
+  /* ===== 採択のアピール ===== */
+  .hero-visual .hero-award {
+    margin-top: 20px;
+    padding: 16px 20px;
+    background: var(--color-surface);
+    border: 3px solid var(--color-accent);
+    border-radius: var(--radius);
+    box-shadow: 0 4px 14px rgba(217, 119, 95, 0.18);
+    color: var(--color-text);
+    font-family: "Noto Sans JP", sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+  }
+  .hero-visual .hero-award .award-badge {
+    display: table;
+    margin: 0 auto 6px;
+    padding: 2px 14px;
+    border-radius: 999px;
+    background: var(--color-accent);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+  }
+  .hero-visual .hero-award strong {
+    display: block;
+    color: var(--color-accent);
+    font-size: 19px;
+    line-height: 1.5;
+  }
   .btn {
     display: inline-block;
     padding: 14px 32px;
@@ -276,6 +306,10 @@
     border-radius: 10px;
     padding: 16px 20px;
   }
+  .name-origin .name-origin-whole {
+    grid-column: 1 / -1;
+    background: var(--color-accent-light);
+  }
   .name-origin dt {
     font-weight: 700;
     color: var(--color-main);
@@ -350,6 +384,16 @@
     text-decoration: none;
     margin: 12px 0 4px;
   }
+  .contact-mail {
+    display: inline-block;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--color-main);
+    text-decoration: none;
+    margin: 8px 0 4px;
+    word-break: break-all;
+  }
+  .contact-label { margin-top: 20px; }
   .contact-info { margin-top: 16px; }
   .contact-note {
     margin-top: 32px;
@@ -452,16 +496,31 @@
         <a href="#contact" class="btn">お問い合わせはこちら</a>
       </div>
       <div class="hero-visual">
-        <!-- 握手とハートのイラスト（信頼を築くイメージ） -->
-        <svg viewBox="0 0 360 260" role="img" aria-label="握手をして信頼を築くイメージ">
-          <path d="M180 240 C 60 160, 20 110, 40 60 C 60 15, 130 10, 180 65 C 230 10, 300 15, 320 60 C 340 110, 300 160, 180 240 Z" fill="#d9775f" opacity="0.85"/>
-          <rect x="0" y="105" width="70" height="60" rx="6" fill="#2f6f6a"/>
-          <rect x="290" y="105" width="70" height="60" rx="6" fill="#2f6f6a"/>
-          <path d="M70 110 L 140 100 C 160 98, 175 108, 190 118 L 240 150 C 252 158, 246 176, 232 172 L 200 160" fill="#ffffff" stroke="#333" stroke-width="4" stroke-linejoin="round"/>
-          <path d="M290 110 L 230 104 C 210 102, 190 112, 170 126 L 130 156 C 118 166, 126 182, 140 178 L 160 170 C 166 184, 182 186, 190 176 C 198 188, 214 186, 220 174 C 230 182, 246 176, 244 162 L 290 160 Z" fill="#ffffff" stroke="#333" stroke-width="4" stroke-linejoin="round"/>
-          <path d="M70 160 L 110 162" stroke="#333" stroke-width="4" stroke-linecap="round"/>
-        </svg>
+<svg viewBox="0 0 360 260" role="img" aria-label="パズルのピースがつながり、支援がかみ合うイメージ">
+  <circle cx="180" cy="130" r="114" fill="#ffffff" opacity="0.65"/>
+  <!-- 左のピース -->
+  <path d="M70 80 L 170 80 L 170 112 C 186 104, 198 116, 198 130 C 198 144, 186 156, 170 148 L 170 180 L 138 180 C 146 196, 134 208, 120 208 C 106 208, 94 196, 102 180 L 70 180 Z" fill="#2f6f6a"/>
+  <!-- 右のピース -->
+  <path d="M176 80 L 290 80 L 290 180 L 258 180 C 266 196, 254 208, 240 208 C 226 208, 214 196, 222 180 L 176 180 L 176 150 C 190 158, 204 146, 204 130 C 204 114, 190 102, 176 110 Z" fill="#d9775f"/>
+  <!-- 下のピース -->
+  <path d="M70 186 L 104 186 C 98 200, 108 214, 120 214 C 132 214, 142 200, 136 186 L 224 186 C 218 200, 228 214, 240 214 C 252 214, 262 200, 256 186 L 290 186 L 290 240 L 70 240 Z" fill="#f2c66d"/>
+  <!-- ハート -->
+  <path d="M120 140 C 104 130, 106 116, 113 116 C 116 116, 119 119, 120 122 C 121 119, 124 116, 127 116 C 134 116, 136 130, 120 140 Z" fill="#ffffff"/>
+  <path d="M240 140 C 224 130, 226 116, 233 116 C 236 116, 239 119, 240 122 C 241 119, 244 116, 247 116 C 254 116, 256 130, 240 140 Z" fill="#ffffff"/>
+  <path d="M180 232 C 164 222, 166 208, 173 208 C 176 208, 179 211, 180 214 C 181 211, 184 208, 187 208 C 194 208, 196 222, 180 232 Z" fill="#d9775f"/>
+  <!-- きらめき -->
+  <path d="M60 50 L 64 60 L 74 64 L 64 68 L 60 78 L 56 68 L 46 64 L 56 60 Z" fill="#f2c66d"/>
+  <path d="M306 40 L 309 48 L 317 51 L 309 54 L 306 62 L 303 54 L 295 51 L 303 48 Z" fill="#2f6f6a" opacity="0.6"/>
+</svg>
+<!--
         <p>握手をして信頼を築くイメージです</p>
+-->
+        <p class="hero-award">
+          <span class="award-badge">採択事業</span>
+          長野県産業労働部 経営創業支援課の
+          <strong>長野県ソーシャル・ビジネス<br>創業支援事業</strong>
+          に採択されています
+        </p>
       </div>
     </div>
   </div>
@@ -491,7 +550,7 @@
         <p>と感じたら、【カーティアス パートナー】にご連絡ください。</p>
         <p class="highlight"><span class="free-badge">無料</span>原則として、利用者負担はかかりませんのでご安心ください。<br>相談支援事業は公費負担となるため、無料でご利用いただけます。</p>
         <p>障がい福祉サービスを利用するには、現在お住まいの市町村窓口で利用申請が必要となります。</p>
-        <p>坂城町にお住まいの方は、【カーティアス パートナー】または坂城町役場 福祉課へお問い合わせください。<br>千曲市・上田市にお住まいの方は、各市役所の福祉課へお問い合わせください。</p>
+        <p>坂城町にお住まいの方は、【カーティアス パートナー】または坂城町役場 福祉健康課へお問い合わせください。<br>千曲市・上田市にお住まいの方は、各市役所の福祉課へお問い合わせください。</p>
       </div>
 
       <h3 class="sub-title">事業内容</h3>
@@ -508,17 +567,17 @@
       <h2 class="section-title">事業所紹介</h2>
       <div class="facility">
         <figure>
-          <img src="images/exterior.jpg" alt="カーティアス パートナー 事業所の外観" loading="lazy">
+          <img src="images/exterior_all.jpg" alt="カーティアス パートナー 事業所の建物と駐車場" loading="lazy">
           <figcaption>
-            <strong>事業所の外観</strong>
+            <strong>事業所の全景</strong>
             駐車場は5台駐車可能です。
           </figcaption>
         </figure>
         <figure>
-          <img src="images/interior.jpg" alt="カーティアス パートナー 事業所の内観（面談室）" loading="lazy">
+          <img src="images/exterior_front.jpg" alt="カーティアス パートナー 事業所の建物の正面" loading="lazy">
           <figcaption>
-            <strong>事業所の内観</strong>
-            個室で落ち着いて面談ができます。
+            <strong>事業所の正面</strong>
+            建物の正面です。
           </figcaption>
         </figure>
       </div>
@@ -540,9 +599,13 @@
             <dt>パートナー（partner）</dt>
             <dd>様々な意味がありますが、事業所として「安定」と「信頼」という意味を取りました。</dd>
           </div>
+          <div class="name-origin-whole">
+            <dt>カーティアス パートナー</dt>
+            <dd>丁寧で思いやりのある相手</dd>
+          </div>
         </dl>
-        <p>それは、自分自身にも障がいのある子どもがいまして、支援者としての立場や保護者としての想いが色々とある中で、本人のやりたいことをどう応援できるのか考えることが多いのです。</p>
-        <p>これから出会う利用者さん、保護者の方に対して、丁寧な関わりから信頼を築き、安定感のある人生を共に歩みたい。</p>
+        <p>私自身にも障がいのある子供が居まして、支援者としての立場や保護者としての想いが色々とある中で、本人のやりたいことをどう応援出来るのか考えることが多いのです。</p>
+        <p>これから出会う利用者さん、保護者の方に対して、事業所の名前通り丁寧で思いやりのある相談支援専門員として信頼関係を築き、安定感のある人生を共に歩みたい。</p>
         <p class="message-catch">【地域で困っている方を丁寧に応援したい】</p>
         <p style="text-align:center;">そんな想いで開所しました。</p>
       </div>
@@ -555,9 +618,8 @@
       <h2 class="section-title">会社概要</h2>
       <table class="company-table">
         <tr><th>会社名</th><td>合同会社カーティアス坂城</td></tr>
-        <tr><th>設立</th><td>2026年10月</td></tr>
+        <tr><th>設立</th><td>2026年12月</td></tr>
         <tr><th>代表社員</th><td>戸谷 淳</td></tr>
-        <tr><th>資本金</th><td>500,000円</td></tr>
         <tr><th>従業員数</th><td>1名</td></tr>
         <tr><th>所在地</th><td>長野県埴科郡坂城町上五明1338-1</td></tr>
         <tr><th>事業内容</th><td>指定特定相談支援事業所運営<br>指定障害児相談支援事業所運営<br>その他付随する事業</td></tr>
@@ -565,7 +627,7 @@
 
       <h3 class="sub-title">沿革</h3>
       <ul class="history">
-        <li><time datetime="2026-10">2026年10月</time>法人設立</li>
+        <li><time datetime="2026-12">2026年12月</time>法人設立</li>
         <li><time datetime="2026-12">2026年12月</time>カーティアス パートナー開所</li>
       </ul>
     </div>
@@ -578,8 +640,9 @@
       <div class="contact-card">
         <p class="contact-name"><small>相談支援事業所</small>カーティアス パートナー</p>
         <p>お電話でのお問い合わせ</p>
-        <a href="tel:0268820000" class="contact-tel">0268-82-0000</a>
-        <p>FAX：0268-82-0000</p>
+        <a href="tel:09071843859" class="contact-tel">090-7184-3859</a>
+        <p class="contact-label">メールでのお問い合わせ</p>
+        <a href="mailto:courteous-sakaki2026@outlook.jp" class="contact-mail">courteous-sakaki2026@outlook.jp</a>
         <div class="contact-info">
           <p>〒389-0606　長野県埴科郡坂城町上五明1338-1</p>
           <p>しなの鉄道 坂城駅より徒歩15分</p>
